@@ -1,9 +1,97 @@
 <!DOCTYPE html>
 <html lang="ja">
-    <head>
-        <meta charset="UTF-8"><title>Portfolio</title> <link rel="stylesheet" href="style.css">
-    </head> 
-    <body> 
-        <h1 class="title">現在制作中</h1> 
-    </body> 
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="2I-30_制作実績">
+  <title>高専2年生 東白翔|Portfolio</title>
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/script.js" defer></script>
+</head>
+<body>
+
+  <!-- ヘッダー / ナビゲーション -->
+  <header id="header">
+    <a href="#top" class="logo">home</a>
+    <button id="menu-toggle" aria-expanded="false">メニュー</button>
+    <nav id="nav">
+      <ul>
+        <li><a href="#about">About</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#works">Works</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="top">
+
+    <!-- ヒーロー -->
+    <section id="hero">
+      <h1>名前</h1>
+      <p>肩書き(例:Webエンジニア志望)</p>
+      <p>ひとことキャッチコピー</p>
+      <a href="#works" class="button">作品を見る</a>
+    </section>
+
+    <!-- 自己紹介 -->
+    <section id="about">
+      <h2>About</h2>
+      <img src="images/profile.jpg" alt="プロフィール写真">
+      <p>自己紹介文がここに入ります。</p>
+    </section>
+
+    <!-- スキル -->
+    <section id="skills">
+      <h2>Skills</h2>
+      <ul class="skill-list">
+        <li class="skill">
+          <h3>HTML / CSS</h3>
+          <p>経験年数・できることなど</p>
+        </li>
+        <li class="skill">
+          <h3>JavaScript</h3>
+          <p>経験年数・できることなど</p>
+        </li>
+        <li class="skill">
+          <h3>その他</h3>
+          <p>Git、Pythonなど</p>
+        </li>
+      </ul>
+    </section>
+
+    <!-- 作品 -->
+    <section id="works">
+      <h2>Works</h2>
+      <div class="work-list">
+        <article class="work">
+          <img src="images/work1.jpg" alt="作品1のスクリーンショット">
+          <h3>作品タイトル</h3>
+          <p>何を作ったか・工夫した点</p>
+          <p class="tech">使用技術:HTML / CSS / JavaScript</p>
+          <a href="#" target="_blank" rel="noopener">サイトを見る</a>
+          <a href="#" target="_blank" rel="noopener">GitHub</a>
+        </article>
+        <!-- 作品を増やすときは article をコピー -->
+      </div>
+    </section>
+
+    <!-- お問い合わせ -->
+    <section id="contact">
+      <h2>Contact</h2>
+      <p>お仕事のご相談やご連絡はこちらからどうぞ。</p>
+      <ul>
+        <li><a href="mailto:example@example.com">example@example.com</a></li>
+        <li><a href="https://github.com/" target="_blank" rel="noopener">GitHub</a></li>
+        <li><a href="https://x.com/" target="_blank" rel="noopener">X (Twitter)</a></li>
+      </ul>
+    </section>
+
+  </main>
+
+  <footer>
+    <p><small>&copy; 2026 〇〇</small></p>
+  </footer>
+
+</body>
 </html>
