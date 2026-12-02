@@ -8,6 +8,7 @@
   --line: #444444;        /* 区切り線 */
   --line-light: #d0d0d0;  /* 薄い線 */
   --accent: #f8f6be;      /* マウスを重ねたときの色 */
+  --link:#1e4de8;
   --width: 1100px;        /* 中身の最大幅 */
 }
 
@@ -31,7 +32,7 @@ body {
 }
 
 a {
-  color: var(--accent);
+  color: var(--link);
 }
 
 img {
@@ -70,12 +71,6 @@ header {
 .logo::before {
   content: "# ";
 }
-
-/* JSを書くまでは、スマホ用ボタンは隠しておく */
-#menu-toggle {
-  display: none;
-}
-
 /* =========================================
    3. ナビゲーション(四角で囲み、ホバーで色が変わる)
    ========================================= */
@@ -97,7 +92,7 @@ nav a {
 
 nav a:hover,
 nav a:focus-visible {
-  background: var(--accent);              /* 重ねると青に変わる */
+  background: var(--accent);              /* 重ねると薄黄色に変わる */
   color: #1b1402;
 }
 
@@ -158,11 +153,6 @@ h3 {
   transition: background 0.25s, color 0.25s;
 }
 
-.button:hover {
-  background: var(--accent);
-  border-color: var(--accent);
-  color: #ffffff;
-}
 
 /* =========================================
    6. About
