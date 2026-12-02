@@ -48,6 +48,10 @@ ul {
    2. ヘッダー(名前を左、メニューを右に配置)
    ========================================= */
 header {
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  background: var(--bg);
   display: flex;
   justify-content: space-between;
   align-items: flex-end;
@@ -157,13 +161,59 @@ h3 {
 /* =========================================
    6. About
    ========================================= */
-#about img {
-  width: 100%;
-  max-width: 260px;
-  margin-bottom: 20px;
-  border: 1px solid var(--line-light);
+/* =========================================
+   12. タイムライン(縦線と丸でつなぐ)
+   ========================================= */
+.timeline {
+  list-style: none;            /* 「1. 2. 3.」の数字を消す */
+  position: relative;
+  padding-left: 48px;
 }
 
+/* 縦線(黒) */
+.timeline::before {
+  content: "";
+  position: absolute;
+  left: 15px;
+  top: 8px;
+  bottom: 8px;
+  width: 2px;
+  background: #000000;
+}
+
+.timeline-item {
+  position: relative;
+  padding-bottom: 40px;
+}
+
+.timeline-item:last-child {
+  padding-bottom: 0;
+}
+
+/* 丸(黒縁・中は薄い黄色) */
+.timeline-item::before {
+  content: "";
+  position: absolute;
+  left: -39px;
+  top: 4px;
+  width: 14px;
+  height: 14px;
+  box-sizing: border-box;
+  border: 2px solid #000000;
+  border-radius: 50%;
+  background: var(--accent);
+}
+
+.timeline .date {
+  color: var(--text);
+  font-weight: 700;
+  letter-spacing: 0.05em;
+}
+
+.timeline .desc {
+  color: var(--muted);
+  font-size: 0.95rem;
+}
 /* =========================================
    7. Skills(カードを並べる)
    ========================================= */
