@@ -7,7 +7,7 @@
   --muted: #666666;       /* 補足文字 */
   --line: #444444;        /* 区切り線 */
   --line-light: #d0d0d0;  /* 薄い線 */
-  --accent: #1d4ed8;      /* マウスを重ねたときの色 */
+  --accent: #f8f6be;      /* マウスを重ねたときの色 */
   --width: 1100px;        /* 中身の最大幅 */
 }
 
@@ -81,7 +81,7 @@ header {
    ========================================= */
 nav ul {
   display: flex;
-  gap: 8px;
+  gap: 6px;
 }
 
 nav a {
@@ -98,7 +98,7 @@ nav a {
 nav a:hover,
 nav a:focus-visible {
   background: var(--accent);              /* 重ねると青に変わる */
-  color: #ffffff;
+  color: #1b1402;
 }
 
 /* =========================================
